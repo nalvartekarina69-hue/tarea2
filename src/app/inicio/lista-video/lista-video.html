@@ -1,0 +1,19 @@
+<div class="bg-[#021228] flex flex-col py-[20px] px-[10px]">
+    <div class="flex justify-between my-4 align-middle text-white">
+        <h2 class=" text-3xl relative"> ULTIMOS VIDEOS</h2>
+        <span class="absolute text-[90px] text-white text-opacity-5">Videos</span>
+        <span class="text-[10px] flex align-middle"><mat-icon>movie</mat-icon>MÁS VIDEOS</span>
+    </div>
+        <div class="flex flex-wrap justify-items-center gap-2">
+    @for(lis of listVideo;track $index){
+        <div class="w-[300px] mx-auto">
+        <iframe 
+  [src]="transform(lis.url,'resourceUrl')"  
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+    <span class="overflow-hidden">{{lis.titulo}}</span>
+        </div>}</div>
+</div>

@@ -1,0 +1,16 @@
+<div class="block py-[30px] px-[20px] justify-between sm:flex sm:flex-wrap md:justify-center">
+    <div class="ml-2 mt-5 w-[200px] sm:w-[300px]">
+    <h3 class="text-[#0A50B4] text-extrabold tracking-wide text-lg mb-2">Libro de reclamaciones</h3>
+    <img src="lib.png"></div>
+    @for(list of listaFooter;track $index){
+        <div class="ml-2 mt-5 w-[200px] sm:w-[300px]">
+            <h3 class="text-[#0A50B4] text-extrabold tracking-wide text-lg mb-2">{{list.titulo}}</h3>
+            @for(lis of list.subti;track $index){
+                <span class="text-gray-600 block  border-b-[1px] border-dotted border-gray-950 w-fit md:leading-10">{{lis}}</span>
+            }
+        </div>
+    }
+</div>
+<div class="bg-[#0A50B4] p-[15px] text-white text-sm">
+    <span>Municipalidad de La Victoria : Av. Iquitos N° 500, Lima 13 - Perú</span>
+</div>
